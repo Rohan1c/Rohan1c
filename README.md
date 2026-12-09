@@ -13,8 +13,8 @@
 
 ### About me
 
-- Third-year AI &amp; ML student who likes problems where the evaluation is harder than the model.
-- Research intern at **NIT Goa** (May to June 2026), working on soft computing and machine learning.
+- Third-year AI & ML student who likes problems where the evaluation is harder than the model.
+- Former research intern at **NIT Goa** (May to June 2026), where I worked on soft computing and machine learning.
 - Web developer at the **Microsoft Innovations Club, VIT Chennai**, building the club site in Next.js and React.
 - Looking for internships in **ML, data science or software engineering**.
 
@@ -27,7 +27,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 
 **Machine learning**
 
@@ -50,6 +50,6 @@
 ### GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rohan1c&show_icons=true&hide_border=true&bg_color=00000000&title_color=2F81F7&icon_color=2F81F7&text_color=8B949E" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan1c&layout=compact&hide_border=true&bg_color=00000000&title_color=2F81F7&text_color=8B949E" alt="Top languages"/>
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats"/>
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages"/>
 </p>
